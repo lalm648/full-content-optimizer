@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 247 244 236;
+  --surface-raised: 255 251 245;
+  --surface-sunken: 235 229 219;
+  --ink: 34 31 28;
+  --ink-muted: 92 84 74;
+  --ink-faint: 138 129 119;
+  --edge: 206 196 184;
+  --accent: 181 102 54;
+  --accent-soft: 237 212 194;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: rgb(var(--ink));
+  background:
+    radial-gradient(circle at top left, rgba(181, 102, 54, 0.12), transparent 26rem),
+    linear-gradient(180deg, rgb(var(--surface-raised)) 0%, rgb(var(--surface)) 100%);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(181, 102, 54, 0.18);
+}
